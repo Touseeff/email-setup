@@ -36,7 +36,7 @@
                 @if($template->variables_used)
                 <div class="mt-2">
                     @foreach($template->variables_used as $var)
-                        <span class="badge bg-light text-dark border">{{ '{{ ' . $var . ' }}' }}</span>
+                        <span class="badge bg-light text-dark border">@php echo e('{{ ' . $var . ' }}'); @endphp</span>
                     @endforeach
                 </div>
                 @endif
